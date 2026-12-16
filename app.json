@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Dosewise",
+    "slug": "dosewise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": { "bundleIdentifier": "dev.coderockizzy.dosewise" },
+    "android": { "package": "dev.coderockizzy.dosewise" },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-sqlite", "expo-notifications", "expo-localization"]
+  }
+}

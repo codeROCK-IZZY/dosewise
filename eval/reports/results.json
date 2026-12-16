@@ -1,0 +1,48 @@
+{
+  "people": 2000,
+  "scheduling": {
+    "dosewise": {
+      "dailyReminders": 400378,
+      "dailyWrongTime": 0,
+      "dailyTooClose": 0,
+      "intervalGaps": 172830,
+      "intervalWrongGap": 0,
+      "maxGapErrorH": 0
+    },
+    "24-hour timers": {
+      "dailyReminders": 400860,
+      "dailyWrongTime": 82706,
+      "dailyTooClose": 0,
+      "intervalGaps": 172830,
+      "intervalWrongGap": 0,
+      "maxGapErrorH": 0
+    },
+    "calendar triggers": {
+      "dailyReminders": 400637,
+      "dailyWrongTime": 0,
+      "dailyTooClose": 492,
+      "intervalGaps": 172868,
+      "intervalWrongGap": 1470,
+      "maxGapErrorH": 11
+    }
+  },
+  "calendar_reminders_that_never_fire": 233,
+  "notification_limit": {
+    "schedule everything (OS keeps 64), app opened every 1 to 7 days": {
+      "doses": 37903,
+      "reminded": 37199
+    },
+    "dosewise planner, app opened every 1 to 7 days": {
+      "doses": 37902,
+      "reminded": 37778
+    },
+    "schedule everything (OS keeps 64), app opened every 7 to 14 days": {
+      "doses": 37784,
+      "reminded": 28136
+    },
+    "dosewise planner, app opened every 7 to 14 days": {
+      "doses": 37641,
+      "reminded": 32339
+    }
+  }
+}
